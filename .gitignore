@@ -1,0 +1,13 @@
+/node_modules
+/.next
+/.npm-cache
+/.noir-check
+/design-reference/
+/.vercel/
+/next-env.d.ts
+*.tsbuildinfo
+/npm-debug.log*
+.env
+.env.*
+*.env
+*.env.*
